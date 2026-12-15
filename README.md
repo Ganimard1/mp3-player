@@ -1,5 +1,5 @@
 # MP3-player
-I've been recently playing my music on youtube music and spotify and there's so many ads, so I want to download my music and play it independently and offline on this MP3 player.
+I've been recently playing my music on youtube music and spotify and there's so many ads, so I want to download my music and play it independently and offline on this MP3 player. This project is also a submission to Hackclub's Fabricate YSWS.
 
 I've chosen not to do a custom PCB. I had actually started a custom pcb design but realised that I needed the module version of the parts in my BOM. Having modules saves a bunch of hassle and reduces the BOM significantly. I cannot find reliable footprints and symbols for the modules of say for example, the dac (PCM5102A) (everything will be inside the case anyway). This is why I did not choose a custom pcb.
 
