@@ -50,6 +50,11 @@ rescan card, battery voltage.
 The mode, volume, repeat and shuffle are saved in flash (NVS) and survive a
 power cycle.
 
+## Wiring diagram:
+
+<img width="1575" height="1491" alt="wiring_diagram" src="https://github.com/user-attachments/assets/a8285d2b-8f04-49e8-9023-d8c59bbb9958" />
+
+
 ## Disclaimers
 
 - **MP3 only** obviously
