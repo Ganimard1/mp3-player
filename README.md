@@ -50,33 +50,10 @@ rescan card, battery voltage.
 The mode, volume, repeat and shuffle are saved in flash (NVS) and survive a
 power cycle.
 
-## How it works
+## Disclaimers
 
-- One MP3 decoder (Helix) feeds two sinks. **Wired**: I2S to the PCM5102A at
-  the file's own sample rate. **Bluetooth**: decoded PCM goes into a 0.37 s
-  ring buffer that the A2DP source pulls from, so the SD card is never touched
-  from the Bluetooth task.
-- Volume is a software gain on the PCM, before either sink, so it works the
-  same on both outputs and never clips (0-100 %, about -40 dB to 0 dB).
-- Switching output restarts the current track at the same position.
-
-| File | Job |
-|---|---|
-| `src/main.cpp` | controller: track list logic, end of track, loop |
-| `src/audio.cpp` | Helix decode, I2S output, A2DP source, ring buffer |
-| `src/media.cpp` | SD scan, `.m3u` playlists, queue |
-| `src/ui.cpp` | OLED screens, encoder event handling |
-| `src/encoder.cpp` | quadrature ISR, click and long press |
-| `src/settings.cpp` | NVS storage |
-| `src/power.cpp` | battery divider on IO34 |
-| `src/config.h` | pin map, constants |
-
-## Known limits
-
-- **MP3 only** (MPEG-1/2 layer 3, 8-48 kHz). Helix gives no AAC, FLAC or Ogg.
-- **44.1 kHz files are the safe choice.** A2DP fixes the stream at 44.1 kHz, so
-  a 48 kHz file plays fast over Bluetooth. Over the wire the I2S clock follows
-  the file.
+- **MP3 only** obviously
+- **44.1 kHz files are the safe choice.**
 - No ID3 tags: the title is the file name.
 - 400 songs maximum in the scan (raise `MAX_SONGS` in `config.h`).
 - If the knob turns the wrong way, set `ENC_DIRECTION` to `-1`; if one detent
