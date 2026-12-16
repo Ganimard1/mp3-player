@@ -5,9 +5,11 @@ I've chosen not to do a custom PCB. I had actually started a custom pcb design b
 
 This left me with just the case and firmware to design:
 
-<img width="1919" height="1079" alt="Screenshot 2026-12-13 184943" src="https://github.com/user-attachments/assets/6ede7d83-c854-440d-b612-457877d0a1cc" />
+<img width="1919" height="1079" alt="Screenshot 2026-12-16 205626" src="https://github.com/user-attachments/assets/641ac950-a9b2-48dc-8b76-0915096583ea" />
 
-<img width="1919" height="1079" alt="Screenshot 2026-12-13 184949" src="https://github.com/user-attachments/assets/4e54fdbd-c2e9-48fb-bb04-fcfcbbc68f7e" />
+<img width="1919" height="1079" alt="Screenshot 2026-12-16 205638" src="https://github.com/user-attachments/assets/e13a386e-c5ec-49a9-be5c-2bcd454423e3" />
+
+<img width="1919" height="1079" alt="Screenshot 2026-12-16 205616" src="https://github.com/user-attachments/assets/2cbba7fd-8275-46f0-858b-c5cd743acf94" />
 
 <img width="1919" height="1079" alt="Screenshot 2026-12-04 155639" src="https://github.com/user-attachments/assets/d3567f30-4493-4a36-94e9-7172d1634047" />
 
