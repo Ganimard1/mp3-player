@@ -54,6 +54,7 @@ power cycle.
 
 ## Wiring diagram:
 
+<img width="1575" height="1292" alt="wiring_diagram" src="https://github.com/user-attachments/assets/87de178a-2b43-49d6-ad43-a0593b677895" />
 
 
 ## Disclaimers
