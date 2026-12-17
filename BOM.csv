@@ -1,11 +1,11 @@
 Part name,Qty.,Price,Link,Status,Notes
-ESP32 devkitc 32E,1,27.74,https://www.amazon.com.au/DIGISHUO-2Pcs-SP32-DevKitC-32E-Development-Integrated/dp/B0F4MMRJFH?th=1,yet to buy,Pack of 2 and microUSB cable given
-PCM5102A,1,14.99,https://epartners.co.nz/products/vx3012,yet to buy,
-EC11 rotary encoder,1,1.99,https://epartners.co.nz/products/ha1009,already have,
-MicroSD card module,1,6.55,https://www.adafruit.com/product/4682,yet to buy,
-5V usb charger module,1,14.95,https://www.amazon.com/UMLIFE-Ultra-Mini-Charger-Charging-Protection/dp/B0BRXYZTWN?th=1,yet to buy,Pack of 10
-"1.3"" OLED display",1,5.69,https://www.nznelectronics.co.nz/products/0-96-oled-display-module-128x64-i2c-ssd1306-arduino-compatible,yet to buy,
-perfboard,1,6,https://zaitronics.com.au/products/copper-prototype-perfboard-10x15cm,yet to buy,
-wires,1 (kit),21.44,https://www.amazon.com.au/DIANN-Breadboard-Solderless-Flexible-Connecting/dp/B0F5VQM5D8,yet to buy,Kit of 840pcs
-Battery,1,28,https://zaitronics.com.au/products/3-7v-5000mah-lipo-battery-lithium-polymer-955565,yet to buy,
+ESP32 devkitc 32E,1,$27.74,https://www.amazon.com.au/DIGISHUO-2Pcs-SP32-DevKitC-32E-Development-Integrated/dp/B0F4MMRJFH?th=1,yet to buy,Pack of 2 and microUSB cable given
+PCM5102A,1,$14.99,https://epartners.co.nz/products/vx3012,yet to buy,
+EC11 rotary encoder,1,$1.99,https://epartners.co.nz/products/ha1009,already have,
+MicroSD card module,1,$6.55,https://www.adafruit.com/product/4682,yet to buy,
+5V usb charger module,1,$14.95,https://www.amazon.com/UMLIFE-Ultra-Mini-Charger-Charging-Protection/dp/B0BRXYZTWN?th=1,yet to buy,Pack of 10
+"1.3"" OLED display",1,$5.69,https://www.nznelectronics.co.nz/products/0-96-oled-display-module-128x64-i2c-ssd1306-arduino-compatible,yet to buy,
+perfboard,1,$6,https://zaitronics.com.au/products/copper-prototype-perfboard-10x15cm,yet to buy,
+wires,1 (kit),$21.44,https://www.amazon.com.au/DIANN-Breadboard-Solderless-Flexible-Connecting/dp/B0F5VQM5D8,yet to buy,Kit of 840pcs
+Battery,1,$28,https://zaitronics.com.au/products/3-7v-5000mah-lipo-battery-lithium-polymer-955565,yet to buy,
 ,,$150,,,All prices listed are in NZD with the total including shipping
